@@ -1,0 +1,505 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+    padding-top: 48px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #f5f5f7;
+    margin: 0;
+}
+/* NAVBAR */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+
+    height: 48px;
+    
+    display: flex;
+    align-items: center; 
+    
+    background: rgba(255,255,255,0.85);
+    backdrop-filter: blur(15px);
+    
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    z-index: 1000;
+}
+
+.nav-container {
+    max-width: 1300px;
+    margin: auto;
+    width: 100%;
+
+    display: flex;
+    align-items: center; /* 🔥 importante */
+    justify-content: center;
+
+    height: 100%;
+}
+.logout-btn {
+    background: #3a5a78;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.logout-btn:hover {
+    background: #2f4a63;
+}
+/* USUARIO */
+.usuario {
+    position: absolute;
+    right:10%;
+
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+/* LOGO */
+.logo {
+    position: absolute;
+    left: 10%;
+
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 18px;
+}
+
+/* MENU */
+.menu {
+    display: flex;
+    gap: 35px;
+
+    height: 100%; /* 🔥 importante */
+    align-items: center; /* 🔥 centra vertical */
+}
+
+.menu-item {
+    font-size: 13px;
+    font-weight: 400;
+
+    line-height: 1; /* 🔥 evita desalineación rara */
+
+    display: flex;
+    align-items: center;
+
+    height: 100%;
+}
+.menu-item {
+    opacity: 0.8;
+    transition: opacity 0.2s ease;
+}
+
+.menu-item:hover {
+    opacity: 1;
+}
+
+.menu-item img {
+    height: 14px;
+}
+
+.menu-item:hover {
+    opacity: 1;
+}
+
+/* DROPDOWN FULL */
+.dropdown {
+    position: fixed;
+    top: 50px;
+    width: 100%;
+    display: none;
+    z-index: 900;
+}
+
+.dropdown-inner {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 20px;
+
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+
+    background: rgba(255,255,255,0.85);
+    backdrop-filter: blur(20px);
+    border-radius: 20px;
+
+    box-shadow: 0 30px 60px rgba(0,0,0,0.15);
+}
+
+/* COLUMNAS */
+.dropdown-column h3 {
+    font-size: 12px;
+    color: #6e6e73;
+    margin-bottom: 10px;
+}
+
+.main {
+    font-size: 18px;
+    font-weight: 500;
+    margin: 6px 0;
+}
+
+.sub {
+    font-size: 14px;
+    color: #6e6e73;
+    margin-left: 12px;
+}
+/* PRINCIPAL */
+.dropdown-column .main {
+    font-size: 20px;
+    font-weight: 500;
+    margin: 5px 0;
+}
+
+/* SUBMENÚ (efecto escalera) */
+.dropdown-column .sub {
+    font-size: 14px;
+    color: #6e6e73;
+    margin-left: 10px;
+}
+
+/* LOGOS */
+.logos {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.logos img {
+    height: 50px;
+    object-fit: contain;
+    opacity: 0.7;
+    transition: 0.3s;
+}
+
+.logos img:hover {
+    opacity: 1;
+    transform: scale(1.05);
+}
+
+/* CONTENT MENU */
+.dropdown-content {
+    text-align: left;
+}
+
+.dropdown-content h2 {
+    margin-bottom: 15px;
+    color: #2F4F6F;
+}
+
+.dropdown-content p {
+    margin: 10px 0;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.dropdown-content p:hover {
+    color: #F5A623;
+}
+
+/* OVERLAY */
+.overlay {
+    position: fixed;
+    inset: 0;
+    backdrop-filter: blur(12px);
+    background: rgba(0,0,0,0.1);
+    opacity: 0;
+    transition: 0.3s;
+    pointer-events: none;
+    z-index: 800;
+}
+
+.overlay.active {
+    opacity: 1;
+}
+
+/* MAIN */
+.content {
+    margin-top: 120px;
+    text-align: center;
+    padding: 50px;
+}
+
+/* FOOTER */
+.footer {
+    background: #2F4F6F;
+    color: white;
+    margin-top: 100px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 20px;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 20px;
+    background: #243B55;
+}
+/* CONTENEDOR GENERAL */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+body {
+    background: #f5f5f7; /* 🔥 Apple vibe */
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.hero h1 {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.hero p {
+    color: #6e6e73;
+    font-size: 15px;
+}
+
+/* BUSCADOR */
+.search {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    margin: 50px 18% 60px 18%;
+    height: 45px;
+    width: 700px;
+    padding: 18px 22px;
+    font-size: 17px;
+   
+}
+
+
+.search input {
+    width: 700px;          /* 🔥 tamaño tipo Edge */
+    position:center;
+    height: 47px;          /* 🔥 más altura */
+
+    padding: 0 20px 0 50px;
+    font-size: 17.7px;
+    
+    border-radius: 30px;
+    border: 1px solid #ddd;
+    
+    background: white;
+    
+    box-shadow: 
+        0 8px 25px rgba(0,0,0,0.08),
+        0 2px 6px rgba(0,0,0,0.05);
+
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+.search input:focus {
+  border-color: #3b5b7a; /* tu color */
+    box-shadow: 0 8px 25px rgba(59,91,122,0.2);
+}
+
+
+/* MATERIALES */
+.materials {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+
+    margin-bottom: 50px;
+}
+
+.card {
+    background: white;
+    border-radius: 16px;
+    padding: 20px;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+
+    transition: 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #6e6e73;
+    margin-bottom: 15px;
+}
+
+/* BOTONES */
+.card button {
+    width: 100%;
+    padding: 10px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #2F4F6F;
+    color: white;
+
+    font-size: 14px;
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.card button:hover {
+    background: #243B55;
+}
+
+.card button:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+/* PRÉSTAMOS */
+.loans {
+    margin-top: 20px;
+}
+
+.loans h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.loan-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: white;
+    padding: 15px 20px;
+    border-radius: 12px;
+
+    margin-bottom: 10px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.loan-item span {
+    font-size: 13px;
+    color: #6e6e73;
+}
+/* ANIMACIÓN */
+@keyframes fade {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+#mensaje {
+    margin-top: 15px;
+    font-size: 13px;
+    padding: 10px;
+    border-radius: 10px;
+    animation: fadeIn 0.3s ease;
+}
+
+#mensaje.error {
+    background: #ffecec;
+    color: #e53935;
+}
+
+#mensaje.success {
+    background: #eafaf1;
+    color: #2ecc71;
+}
+/* CONTENEDOR HORIZONTAL */
+.materiales-scroll {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding: 20px 10px;
+    scroll-behavior: smooth;
+}
+
+/* SCROLL BONITO */
+.materiales-scroll::-webkit-scrollbar {
+    height: 8px;
+}
+
+.materiales-scroll::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 10px;
+}
+
+/* CARD TIPO AMAZON */
+.card-material {
+    min-width: 260px;
+    max-width: 260px;
+    background: white;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: 0.3s;
+    flex-shrink: 0;
+}
+
+/* HOVER PRO */
+.card-material:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* BOTÓN */
+.card-material button {
+    margin-top: 15px;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background: #3b5c7a;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card-material button:hover {
+    background: #2f4a63;
+}
+
+/* SIN STOCK */
+.card-material button:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+.materiales-scroll {
+    scroll-snap-type: x mandatory;
+}
+
+.card-material {
+    scroll-snap-align: start;
+}

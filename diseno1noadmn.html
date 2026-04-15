@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>CREN UI Propuesta</title>
+<link rel="stylesheet" href="styles1.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="nav-container">
+
+        <!-- LOGO -->
+        <div class="logo">
+            <img src="logo-cren.png" alt="CREN">
+        </div>
+
+        <!-- MENU -->
+        <div class="menu">
+            
+        </div>
+
+        <form action="logout.php" method="POST" style="position:absolute; top:20px; right:20px;">
+    <button type="submit" class="logout-btn">Cerrar sesión</button>
+    </form>
+        <!-- USUARIO -->
+        <div class="usuario">
+            <img src="logo-cren.png" alt="Usuario">
+           
+        </div>
+
+    </div>
+</header>
+
+<!-- OVERLAY -->
+<div class="overlay"></div>
+
+<!-- CONTENIDO -->
+
+
+    <main class="container">
+
+        <!-- TÍTULO -->
+        <section class="hero">
+            <h1 style="font-size: 43px;">Sistema de Laboratorio</h1>
+            <p style="font-size: 20px;">Consulta y solicita material fácilmente</p>
+        </section>
+
+        <!-- BUSCADOR -->
+        <section class="search">
+            <div class="search-container">
+                    <input type="text" placeholder="🔍  Buscar material...">
+            </div>        
+        </section>
+<br>
+        <!-- RESULTADOS / DISPONIBILIDAD -->
+        <section class="materials">
+
+            <div class="card">
+                <h3>Microscopio</h3>
+                <p>Disponible: 5</p>
+                <button>Solicitar</button>
+            </div>
+
+            <div class="card">
+                <h3>Probeta graduada</h3>
+                <p>Disponible: 2</p>
+                <button>Solicitar</button>
+            </div>
+
+            <div class="card">
+                <h3>Mortero</h3>
+                <p>No disponible</p>
+                <button disabled>Sin stock</button>
+            </div>
+
+        </section>
+
+        <!-- MIS PRÉSTAMOS -->
+        <section class="loans">
+            <h2>Mis préstamos</h2>
+
+            <div class="loan-item">
+                <p><strong>Microscopio</strong></p>
+                <span>Entrega: 25 Oct</span>
+            </div>
+
+            <div class="loan-item">
+                <p><strong>Probeta</strong></p>
+                <span>Entrega: 28 Oct</span>
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-container">
+
+        <div>
+            <h4>CREN</h4>
+            <p>Centro Regional de Educación Normal</p>
+            <p>Iguala de la Independencia</p>
+        </div>
+
+        <div>
+            <h4>Enlaces</h4>
+            <p>Moodle</p>
+            <p>Plataforma ISO</p>
+            <p>CIEES</p>
+        </div>
+
+        <div>
+            <h4>Contacto</h4>
+            <p>📞 488 887 0233</p>
+            <p>✉️ cren@email.com</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 CREN Iguala | Sistema de laboratorio
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
